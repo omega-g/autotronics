@@ -1,0 +1,7 @@
+<launch>
+    <node pkg="joy" exec="joy_node" >
+        <remap from="/joy" to="/cmd_vel/controller" />
+    </node>
+    <node pkg="my_pkg" exec="switcher" />
+
+</launch>
